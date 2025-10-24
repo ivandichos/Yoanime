@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.about-container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, #e05252, #8a2be2); /* Gradient background */
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.nav-item {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-item:hover, .nav-item.active {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.about-section {
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.about-content-left,
+.about-content-right {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.about-content-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.about-content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Impact', sans-serif; /* Example font, adjust as needed */
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 36px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: 'Impact', sans-serif; /* Example font, adjust as needed */
+    letter-spacing: 2px;
+}
+
+.text-box {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.chibi-image {
+    width: 200px; /* Adjust size as needed */
+    height: auto;
+    border-radius: 15px; /* Rounded corners for the image */
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.3); /* Placeholder background */
+    padding: 10px; /* To show the rounded background */
+}
+
+.anime-scene-image {
+    width: 300px; /* Adjust size as needed */
+    height: 200px; /* Adjust height as needed */
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    background-color: rgba(255, 255, 255, 0.3); /* Placeholder background */
+}
